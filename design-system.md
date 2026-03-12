@@ -1,8 +1,8 @@
-==========================================================
-SOCIALGENAI — DESIGN SYSTEM (BLOCO 1 FIXO)
-Inspiração: shadcn/ui · Estilo: Slate dark · Azul corporativo
-Cole este bloco no início de TODOS os prompts do Stitch
-==========================================================
+# SocialGenAI - Design System (Bloco 1 Fixo)
+
+Inspiracao: shadcn/ui · Estilo: Slate dark · Azul corporativo.
+
+Cole este bloco no inicio de TODOS os prompts do Stitch.
 
 ## IDENTIDADE DO PRODUTO
 Nome: SocialGenAI
@@ -259,6 +259,6 @@ Card vazio/CTA: border-style dashed
 7. Fonte Geist em todo o sistema — nunca usar Inter, Roboto ou system fonts
 8. Tokens e chaves de API sempre em Geist Mono
 
-==========================================================
-FIM DO BLOCO 1 — adicione a instrução da jornada abaixo
-==========================================================
+## Fim do Bloco 1
+
+Adicione a instrucao da jornada abaixo.

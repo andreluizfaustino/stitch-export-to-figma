@@ -1,13 +1,11 @@
-==========================================================
-SOCIALGENAI — JORNADA 1: AUTENTICAÇÃO
-4 prompts prontos para usar no Stitch (ui.stitch.google)
-Instrução: cole cada prompt em uma nova geração no Stitch
-==========================================================
+# SocialGenAI - Jornada 1: Autenticacao
+
+4 prompts prontos para usar no Stitch (ui.stitch.google).
+
+Instrucao: cole cada prompt em uma nova geracao no Stitch.
 
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-TELA 1 — LOGIN
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## Tela 1 - Login
 
 ## DESIGN SYSTEM (obrigatório — não alterar)
 
@@ -55,9 +53,7 @@ Estados a mostrar (variações abaixo do card principal ou em anotações):
 Não incluir: sidebar, topbar, navegação. Esta é uma tela isolada pré-login.
 
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-TELA 2 — RECUPERAR SENHA
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## Tela 2 - Recuperar Senha
 
 ## DESIGN SYSTEM (obrigatório — não alterar)
 
@@ -98,9 +94,7 @@ Estado de sucesso (mostrar como variação):
 Não incluir: sidebar, topbar, navegação.
 
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-TELA 3 — REDEFINIR SENHA
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## Tela 3 - Redefinir Senha
 
 ## DESIGN SYSTEM (obrigatório — não alterar)
 
@@ -149,9 +143,7 @@ Estado de link expirado (variação):
 Não incluir: sidebar, topbar, navegação.
 
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-TELA 4 — 2FA (AUTENTICAÇÃO EM DOIS FATORES)
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## Tela 4 - 2FA (Autenticacao em Dois Fatores)
 
 ## DESIGN SYSTEM (obrigatório — não alterar)
 
@@ -198,9 +190,7 @@ Estados a mostrar (variações):
 Não incluir: sidebar, topbar, navegação.
 
 
-==========================================================
-DICA DE USO NO STITCH
-==========================================================
+## Dica de Uso no Stitch
 
 1. Abra ui.stitch.google.com
 2. Inicie uma nova sessão para CADA tela (não misture telas na mesma sessão)
